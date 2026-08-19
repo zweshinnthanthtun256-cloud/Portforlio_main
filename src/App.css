@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* ===== CSS CUSTOM PROPERTIES (Dark Mode Palette) ===== */
+:root {
+  --bg-primary: #0a0e1a;
+  --bg-secondary: #0f1528;
+  --bg-card: rgba(255, 255, 255, 0.04);
+  --accent-purple: #8b5cf6;
+  --accent-cyan: #06b6d4;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --border-subtle: rgba(139, 92, 246, 0.2);
+  --glow-purple: rgba(139, 92, 246, 0.25);
+  --glow-cyan: rgba(6, 182, 212, 0.2);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: "Urbanist", sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    max-width: 1170px;
+    padding-left: 60px;
+    padding-right: 60px;
+    margin: auto;
+}
+
+section {
+    padding: 52px 0;
+    min-height: calc(100vh - 80px);
+}
+
+/* ===== STICKY HEADER — Glassmorphism dark ===== */
+.sticky__header {
+    width: 100%;
+    height: 80px;
+    line-height: 80px;
+    position: sticky;
+    top: 0;
+    left: 0;
+    background: rgba(10, 14, 26, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border-subtle);
+    box-shadow: 0 4px 32px rgba(0, 0, 0, 0.4);
+    z-index: 8888;
+}
+
+@media only screen and (max-width: 768px) {
+    .menu {
+        width: 100%;
+        height: 100%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background: rgba(0, 0, 0, 0.7);
+        z-index: 100;
+        display: none;
+    }
+
+    .menu ul {
+        width: 15rem;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        right: 0;
+        z-index: 200;
+        background: #0f1528;
+        border-left: 1px solid var(--border-subtle);
+        flex-direction: column;
+        line-height: 30px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .show__menu {
+        display: block;
+    }
+}
+
+/* ===== CUSTOM SCROLLBAR — Purple/Cyan ===== */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0e1a;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #8b5cf6, #06b6d4);
+    border-radius: 10px;
+    border: 2px solid #0a0e1a;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #7c3aed, #0891b2);
+}
