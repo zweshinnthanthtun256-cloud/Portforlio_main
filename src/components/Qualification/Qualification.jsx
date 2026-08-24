@@ -79,8 +79,8 @@ const Qualification = () => {
               </div>
 
               <div className='relative' data-aos="fade-left" data-aos-delay="50" data-aos-duration="1300">
-                <h3 className='text-gray-800 text-[16px] font-semibold'>Level 3 Foundation</h3>
-                <span className='inline-block text-[14px] mb-4'>Lithan - EduClassS</span>
+                <h3 className='text-gray-800 text-[16px] font-semibold'>West Yangon Technology</h3>
+                <span className='inline-block text-[14px] mb-4'>Fourth Year</span>
                 <div className='text-[14px]'>
                   <i className='uil uil-calendar-alt mr-2'></i>
                   2025 - Present
