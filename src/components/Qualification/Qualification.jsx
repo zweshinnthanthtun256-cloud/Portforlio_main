@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import lithan from '../../assets/wytu.png';
+import wytu from '../../assets/wytu.png';
 import udemy from '../../assets/gti.jpg';
 import ohmyhome from '../../assets/ayalogo.png';
 import upwork from '../../assets/upwork.jpg';
@@ -79,14 +79,14 @@ const Qualification = () => {
               </div>
 
               <div className='relative' data-aos="fade-left" data-aos-delay="50" data-aos-duration="1300">
-                <h3 className='text-gray-800 text-[16px] font-semibold'>West Yangon Technology</h3>
-                <span className='inline-block text-[14px] mb-4'>Fourth Year</span>
+                <h3 className='text-slate-200 text-[16px] font-semibold'>West Yangon Technological University</h3>
+                <span className='inline-block text-[14px] mb-4'>Computer Science · Fourth Year</span>
                 <div className='text-[14px]'>
                   <i className='uil uil-calendar-alt mr-2'></i>
-                  2025 - Present
+                  2022 - Present
                 </div>
 
-                <img src={lithan} alt="Lithan Logo" className="hidden sm:block absolute -right-[135px] top-[45px] transform -translate-y-[50%]" />
+                <img src={wytu} alt="West Yangon Technological University logo" className="hidden sm:block absolute -right-[135px] top-[45px] transform -translate-y-[50%]" />
               </div>
 
             </div>

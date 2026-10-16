@@ -17,8 +17,7 @@ export default function Footer() {
   return (
     <footer className='footer bg-[#080b16] border-t border-solid border-[rgba(139,92,246,0.2)]'>
       <div className='footer__container container pt-8 pb-12 px-0'>
-        <h1 className='footer__title text-center mb-4
-        text-[32px] font-semibold bg-gradient-to-r from-violet-400 to-cyan-400 bg-clip-text text-transparent'>
+        <h1 className='footer__title text-center mb-4 text-[32px] font-semibold bg-gradient-to-r from-violet-400 to-cyan-400 bg-clip-text text-transparent'>
           Zwe
         </h1>
 
@@ -45,16 +44,14 @@ export default function Footer() {
 
         <div className="footer__social flex justify-center gap-x-5">
 
-          <a className="bg-blue-50 cursor-pointer rounded-md shadow-md shadow-transparent transition-all duration-300 hover:shadow-indigo-200"
-            href='https://www.facebook.com/aungkhantkyaw1505?mibextid=ZbWKwL' target='_blank'>
+          <a className="bg-blue-50 cursor-pointer rounded-md shadow-md shadow-transparent transition-all duration-300 hover:shadow-indigo-200" href='https://www.facebook.com/aungkhantkyaw1505?mibextid=ZbWKwL' target='_blank'>
             <svg className="" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 92 92" fill="none">
               <rect x="0.138672" width="" height="" rx="15" fill="#EDF4FF" />
               <path d="M56.4927 48.6403L57.7973 40.3588H49.7611V34.9759C49.7611 32.7114 50.883 30.4987 54.4706 30.4987H58.1756V23.4465C56.018 23.1028 53.8378 22.9168 51.6527 22.8901C45.0385 22.8901 40.7204 26.8626 40.7204 34.0442V40.3588H33.3887V48.6403H40.7204V68.671H49.7611V48.6403H56.4927Z" fill="#337FFF" />
             </svg>
           </a>
 
-          <a className='cursor-pointer rounded-md shadow-md shadow-transparent transition-all duration-300 hover:shadow-violet-200'
-            href='viber://add?number=+959421171951' target='_blank'>
+          <a className='cursor-pointer rounded-md shadow-md shadow-transparent transition-all duration-300 hover:shadow-violet-200' href='viber://add?number=+959421171951' target='_blank'>
             <svg className="" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 92 93" fill="none">
               <rect x="0.138672" y="1" width="91.5618" height="91.5618" rx="15" fill="#F9F1FF" />
               <path d="M35.4663 64.818C35.4663 64.0512 35.4663 63.2844 35.4663 62.5176C35.4717 62.4862 35.4706 62.4541 35.463 62.4232C35.4554 62.3923 35.4415 62.3632 35.4221 62.3379C35.4027 62.3125 35.3783 62.2913 35.3503 62.2757C35.3223 62.26 35.2914 62.2503 35.2595 62.2469C33.3396 61.707 31.5676 60.7451 30.0755 59.4329C28.9883 58.4538 28.0831 57.2935 27.4011 56.0047C26.4398 54.143 25.8001 52.1352 25.5084 50.0644C25.147 47.4669 25.0214 44.8424 25.1333 42.2227C25.1579 41.0013 25.2209 39.7938 25.3611 38.5724C25.5847 36.2515 26.1762 33.9798 27.1137 31.841C28.2713 29.2112 30.3715 27.0989 33.0092 25.9111C34.806 25.0971 36.6963 24.5029 38.6384 24.1415C40.5428 23.7844 42.471 23.5652 44.4077 23.4857C46.1534 23.4246 47.9011 23.4501 49.6443 23.5621C52.1391 23.6663 54.6114 24.0754 57.0049 24.78C58.7795 25.2864 60.4677 26.0524 62.0137 27.0527C63.5199 28.0763 64.7382 29.4627 65.5538 31.0811C66.5126 32.9714 67.1644 34.9996 67.4851 37.0908C67.6934 38.3324 67.8304 39.5847 67.8952 40.8417C67.9863 42.3996 67.9758 43.9645 67.9162 45.5155C67.8566 47.0665 67.7234 48.5724 67.5307 50.0922C67.287 52.3732 66.5787 54.5817 65.4486 56.5842C63.9777 59.1174 61.6214 61.0303 58.8241 61.9624C56.9113 62.6255 54.9363 63.0974 52.9285 63.3711C51.4599 63.5724 49.9878 63.7181 48.5086 63.7771C47.3765 63.8292 46.2444 63.8153 45.1122 63.7979C44.4708 63.7979 43.8329 63.7355 43.1949 63.6799C43.1323 63.6683 43.0676 63.6752 43.009 63.6999C42.9503 63.7246 42.9004 63.766 42.8655 63.8187C41.5756 65.3524 40.2367 66.8444 38.8872 68.3295C38.6414 68.6004 38.3568 68.8342 38.0425 69.0234C37.8362 69.1574 37.6009 69.2415 37.3557 69.2689C37.1105 69.2963 36.8622 69.2663 36.6309 69.1811C36.3996 69.096 36.1918 68.9583 36.0242 68.779C35.8566 68.5997 35.7339 68.3839 35.6661 68.1491C35.5325 67.7317 35.4662 67.2961 35.4698 66.8583C35.4663 66.1713 35.4663 65.4947 35.4663 64.818ZM37.026 67.7292L37.1908 67.5765L40.1175 64.36C41.2438 63.1225 42.3689 61.8837 43.4929 60.6439C43.5481 60.5682 43.6227 60.5085 43.7089 60.4707C43.7951 60.4329 43.8899 60.4184 43.9836 60.4287C44.3656 60.4669 44.7477 60.4808 45.1332 60.4843C46.4652 60.4843 47.7971 60.4843 49.129 60.3906C50.3383 60.2969 51.544 60.1512 52.7428 59.9638C54.0334 59.7414 55.3111 59.4506 56.5703 59.0929C59.3744 58.3469 61.544 56.7507 62.9075 54.1657C63.7124 52.5764 64.2173 50.8549 64.3971 49.0859C64.6102 47.4187 64.7377 45.7417 64.7792 44.0617C64.8413 41.9511 64.6957 39.8396 64.3445 37.757C64.101 36.2482 63.6628 34.7765 63.0407 33.3781C62.2485 31.6432 61.1269 30.2067 59.3989 29.2838C56.7491 27.8681 53.8819 27.2366 50.9271 26.9139C50.0894 26.8237 49.2517 26.7751 48.4105 26.7439C46.688 26.656 44.9619 26.6652 43.2405 26.7716C42.0025 26.8626 40.7712 27.0271 39.5532 27.2643C37.7619 27.5876 36.0291 28.1723 34.4112 28.9992C33.4733 29.4684 32.6224 30.0913 31.8946 30.8417C30.715 32.1468 29.8498 33.6998 29.3639 35.3837C28.7876 37.3448 28.473 39.3722 28.4281 41.4142C28.3153 43.4562 28.3411 45.5033 28.5052 47.5419C28.6073 48.7551 28.8125 49.9575 29.1186 51.1366C29.574 52.974 30.4575 54.6804 31.6983 56.1192C33.038 57.5872 34.7694 58.6505 36.693 59.1866C36.9349 59.2594 37.0435 59.3427 37.0435 59.6133C37.0225 60.6126 37.0435 61.6119 37.0435 62.6112L37.026 67.7292Z" fill="#754A91" />
@@ -65,8 +62,7 @@ export default function Footer() {
             </svg>
           </a>
 
-          <a className='cursor-pointer rounded-md shadow-md shadow-transparent transition-all duration-300 hover:shadow-sky-200'
-            href='https://t.me/ryux_256' target='_blank'>
+          <a className='cursor-pointer rounded-md shadow-md shadow-transparent transition-all duration-300 hover:shadow-sky-200' href='https://t.me/ryux_256' target='_blank'>
             <svg className="" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 92 93" fill="none">
               <rect x="0.138672" y="1" width="91.5618" height="91.5618" rx="15" fill="#E5F7FF" />
               <path fill-rule="evenodd" clip-rule="evenodd" d="M71.153 49.5768C71.153 63.3922 59.9534 74.5918 46.138 74.5918C32.3227 74.5918 21.123 63.3922 21.123 49.5768C21.123 35.7614 32.3227 24.5618 46.138 24.5618C59.9534 24.5618 71.153 35.7614 71.153 49.5768ZM48.5352 41.901C44.2377 43.7573 31.8466 49.0289 31.8466 49.0289C28.91 50.2169 30.6289 51.3306 30.6289 51.3306C30.6289 51.3306 33.1357 52.2216 35.2846 52.8898C37.4333 53.558 38.5793 52.8156 38.5793 52.8156C38.5793 52.8156 43.5931 49.4002 48.6784 45.7619C52.2597 43.2375 51.4002 45.3165 50.5407 46.2075C48.6784 48.138 45.5986 51.1821 43.02 53.6323C41.8741 54.6719 42.4471 55.5628 42.9485 56.0083C44.4067 57.2873 47.8411 59.6135 49.4003 60.6696C49.8324 60.9623 50.1204 61.1574 50.1826 61.2057C50.5407 61.5028 52.5463 62.8392 53.7639 62.5422C54.9815 62.2452 55.1247 60.5374 55.1247 60.5374C55.1247 60.5374 56.0558 54.4491 56.9154 48.8804C57.0746 47.787 57.2338 46.7166 57.3822 45.7184C57.768 43.1241 58.0812 41.0182 58.133 40.2675C58.3479 37.7431 55.7693 38.7825 55.7693 38.7825C55.7693 38.7825 50.1826 41.1586 48.5352 41.901Z" fill="#34AADF" />
@@ -74,27 +70,11 @@ export default function Footer() {
           </a>
 
 
-          {/* <a href='https://www.facebook.com' target='_blank'
-          className='footer__social-link bg-gray-800 text-white text-[18px]
-          p-[0.4rem] rounded-lg inline-flex hover:text-black'>
-            <i className='bx bxl-facebook'></i>
-          </a>
 
-          <a href='https://www.instagram.com' target='_blank'
-          className='footer__social-link bg-gray-800 text-white text-[18px]
-          p-[0.4rem] rounded-lg inline-flex hover:text-black'>
-            <i className='bx bxl-instagram'></i>
-          </a>
-
-          <a href='https://www.twitter.com' target='_blank'
-          className='footer__social-link bg-gray-800 text-white text-[18px]
-          p-[0.4rem] rounded-lg inline-flex hover:text-black'>
-            <i className='bx bxl-twitter'></i>
-          </a> */}
         </div>
 
         <span className='footer__copy block mt-[35px] text-slate-500 text-center text-[13px]'>
-          All rigths reserved. &#169;Zwe Shin Thant Htun
+          All rights reserved. &#169; Zwe Shin Thant Htun
         </span>
 
       </div>

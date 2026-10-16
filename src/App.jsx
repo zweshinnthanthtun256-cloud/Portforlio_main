@@ -1,4 +1,6 @@
-import './App.css'
+import { useEffect } from 'react'
+import AOS from 'aos'
+import 'aos/dist/aos.css'
 import Header from './components/Header/Header'
 import Home from './components/Home/Home'
 import About from './components/About/About'
@@ -9,21 +11,14 @@ import Projects from './components/Projects/Projects'
 import Contact from './components/Contact/Contact'
 import Footer from './components/Footer/Footer'
 
-import 'remixicon/fonts/remixicon.css'
-import 'boxicons';
-import 'aos/dist/aos.css';
-import Aos from 'aos';
-import { useEffect } from 'react'
-
-
-function App() {
-
+export default function App() {
   useEffect(() => {
-    Aos.init();
+    AOS.init({ duration: 900, once: true, offset: 70 })
+    AOS.refresh()
   }, [])
 
   return (
-    <>
+    <div className="portfolio-app">
       <Header />
       <main>
         <Home />
@@ -35,8 +30,6 @@ function App() {
         <Contact />
       </main>
       <Footer />
-    </>
+    </div>
   )
 }
-
-export default App

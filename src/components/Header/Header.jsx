@@ -60,7 +60,7 @@ export default function Header() {
 
             <div className='leading-[20px]'>
               <h2 className='text-xl font-[700] bg-gradient-to-r from-violet-400 to-cyan-400 bg-clip-text text-transparent'>Zwe</h2>
-              <p className='text-[18px] font-[500] text-slate-400'>porfolio</p>
+              <p className='text-[18px] font-[500] text-slate-400'>portfolio</p>
             </div>
           </div>
           {/* Logo End */}

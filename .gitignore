@@ -11,6 +11,8 @@ node_modules
 dist
 dist-ssr
 *.local
+portfolio-redesign.zip
+public/AungKhantKyaw_Resume.pdf
 
 # Editor directories and files
 .vscode/*

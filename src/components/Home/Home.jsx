@@ -49,11 +49,11 @@ export default function Home() {
           <ul className="wrapper">
             <li className="icon facebook">
               <span className="tooltip">Facebook</span>
-              <span><a href='' target='_blank'><i className="uil uil-facebook-f"></i></a></span>
+              <span><a href='https://www.facebook.com/aungkhantkyaw1505' target='_blank' rel='noreferrer'><i className="uil uil-facebook-f"></i></a></span>
             </li>
             <li className="icon linkedin">
               <span className="tooltip">Linkedin</span>
-              <span><a href='https://www.linkedin.com/in/zwe-shin-thant-htun-4937662aa/' target='_blank'><i className="uil uil-linkedin"></i></a></span>
+              <span><a href='https://www.linkedin.com/in/zwe-shin-thant-htun-4937662aa/' target='_blank' rel='noreferrer'><i className="uil uil-linkedin"></i></a></span>
             </li>
             {/* <li className="icon instagram">
                   <span className="tooltip">Instagram</span>
@@ -61,7 +61,7 @@ export default function Home() {
                 </li> */}
             <li className="icon github">
               <span className="tooltip">Github</span>
-              <span><a href='https://github.com/zweshinnthanthtun256-cloud' target='_blank'><i className="uil uil-github"></i></a></span>
+              <span><a href='https://github.com/zweshinnthanthtun256-cloud' target='_blank' rel='noreferrer'><i className="uil uil-github"></i></a></span>
             </li>
             {/* <li className="icon youtube">
                   <span className="tooltip">Youtube</span>
